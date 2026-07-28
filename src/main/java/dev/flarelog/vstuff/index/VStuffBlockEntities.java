@@ -6,6 +6,7 @@ import com.tterrag.registrate.util.entry.BlockEntityEntry;
 import dev.flarelog.vstuff.VStuff;
 import dev.flarelog.vstuff.content.physics.levituff.LevituffBlockEntity;
 import dev.flarelog.vstuff.content.physics.levituff.RefinedLevituffBlockEntity;
+import dev.flarelog.vstuff.content.physics.ships.nails.NailHeadEntity;
 import dev.flarelog.vstuff.content.physics.ships.reactionwheel.ReactionWheelBlockEntity;
 import dev.flarelog.vstuff.content.physics.ships.reactionwheel.ReactionWheelRenderer;
 import dev.flarelog.vstuff.content.physics.ships.reactionwheel.ReactionWheelVisual;
@@ -39,6 +40,11 @@ public class VStuffBlockEntities {
     public static final BlockEntityEntry<RefinedLevituffBlockEntity> REFINED_LEVITUFF_BE =
             REGISTRATE.blockEntity("refined_levituff", RefinedLevituffBlockEntity::new)
                     .validBlocks(VStuffBlocks.REFINED_LEVITUFF)
+                    .register();
+
+    public static final BlockEntityEntry<NailHeadEntity> NAIL_HEAD_BE =
+            REGISTRATE.blockEntity("levituff", NailHeadEntity::new)
+                    .validBlocks(VStuffBlocks.LEVITUFF)
                     .register();
 
     public static void register() {}
